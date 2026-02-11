@@ -12,6 +12,10 @@ We collect all our roots ownership, trofeed at different qaotic situations!
 
 ComPoSARC family ©1932 (sience 1932), more alter our genetic activity from 928 [BARDOS SCLJAR](https://ru.wikipedia.org/wiki/Варда_Склир) 
 
+Byzantinempire = ВуЗ А п ти пемп И Ре  (it about High School & Pumping wather uPp and down in BÆRgsMASSIVER;
+
+
+
 I prefear Physic Chemie d'вÅРДгинаЛ (d'wÅRdginal) enad scientific dialects Pycckuü on Translit (Русский on my Nordic Grandma's mothers tong)
 
 I am very happy to explore my roots based on realiTY.
@@ -23,8 +27,12 @@ ___ |||||||bARed]
 
 ლი ბ. 
 
+
+
+```
 ი
 ∞
+```
 
 ___
 ___
@@ -785,31 +793,18 @@ ___
 
 https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html
 
+
+
 ლი ბ. 
 
+```
 ი
 ∞
+```
 
-<html>
-<body>
-<!--StartFragment--><center style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">სტანდარტული MIDI ფაილის ფორმატის სპეციფიკაცია 1.1, განახლებული</font></font></h1></center><b style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://aibolem.github.io/harmonyhelper/doc/index.html"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">უკან</font></font></a></b><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 228, 181); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;"></span><center style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">აბსტრაქტული.</font></font></h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">სტანდარტული MIDI ფაილის ფორმატის დეტალური სპეციფიკაცია</font></font><h1><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">შინაარსი</font></font></h1></center><p align="LEFT" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></p><ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM0_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">0 - შესავალი</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM1_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1 - თანმიმდევრობები, ტრეკები, ბლოკები: ფაილის ბლოკის სტრუქტურა</font></font></a><ul><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM1_1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.1 - ცვლადი სიგრძის რაოდენობა</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM1_2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.2 - ფაილები</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM1_3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.3 - ნაჭრები</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM1_4"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.4 - ბლოკების ტიპები</font></font></a></li></ul></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM2_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">2 - ფრაგმენტების აღწერილობები</font></font></a><ul><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM2_1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">2.1 - სათაურის ნაწილები</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM2_2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">2.2 - MIDI ფაილის ფორმატები 0,1 და 2</font></font></a></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM2_3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">2.3 - ტრეკის ფრაგმენტები</font></font></a></li></ul></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM3_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">3 - მეტა-მოვლენები</font></font></a><ul><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BM3_1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">3.1 - მეტა-მოვლენის განმარტებები</font></font></a></li></ul></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- MIDI შეტყობინებები</font></font><ul><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1.1</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- ძირითადი MIDI შეტყობინებების ცხრილი</font></font></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_2"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1.2</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- MIDI კონტროლერის შეტყობინებების ცხრილი (მონაცემთა ბაიტები)</font></font></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1.3</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- MIDI ნოტების ნომრების ცხრილი</font></font></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_4"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1.4</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- MIDI ინსტრუმენტის ზოგადი პატჩ რუკა</font></font></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_5"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 1.5</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- MIDI დასარტყამი კლავიშების ზოგადი რუკა</font></font></li></ul></li><li><a href="https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA2_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დანართი 2</font></font></a><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;"><span> </span>- პროგრამის ფრაგმენტები და MIDI ფაილების მაგალითები</font></font></li></ul><h3 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://aibolem.github.io/harmonyhelper/index.html" target="_top"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დაბრუნება CSW2-ის მთავარ გვერდზე</font></font></a></h3><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></p><h3 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">აღიარება:</font></font></h3><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ეს დოკუმენტი თავდაპირველად ტექსტის ფორმატში გავრცელდა საერთაშორისო MIDI ასოციაციის მიერ. მე განვაახლე იგი და დავამატე ახალი დანართები.</font></font><br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">© საავტორო უფლება 1999 დევიდ ბექი.</font></font><br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ელ. ფოსტა:<span> </span></font></font><a href="mailto:david@csw2.co.uk" style="font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">david@csw2.co.uk</font></font></a><br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ვებგვერდი:<span> </span></font></font><a href="http://www.csw2.co.uk/" style="font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">http://www.csw2.co.uk</font></font></a><br style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ამ დოკუმენტის თავისუფლად კოპირება შესაძლებელია მთლიანად ან ნაწილობრივ იმ პირობით, რომ ასლი შეიცავს ამ დადასტურებას.</font></font><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></p><h2 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a name="BM0_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">0 - შესავალი</font></font></a></h2><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ეს დოკუმენტი დეტალურად აღწერს MIDI ფაილების სტრუქტურას. MIDI ფაილების მიზანია უზრუნველყოს დროის ნიშნით მონიშნული MIDI მონაცემების ურთიერთგაცვლის საშუალება ერთსა და იმავე ან სხვადასხვა კომპიუტერზე არსებულ სხვადასხვა პროგრამებს შორის. დიზაინის ერთ-ერთი მთავარი მიზანია კომპაქტური წარმოდგენა, რაც მას ძალიან შესაფერისს ხდის დისკზე დაფუძნებული ფაილის ფორმატისთვის, მაგრამ შესაძლოა შეუფერებელი გახადოს მეხსიერებაში შენახვა სეკვენსერის პროგრამის მიერ სწრაფი წვდომისთვის.</font></font></p><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">MIDI ფაილები შეიცავს ერთ ან მეტ MIDI ნაკადს, თითოეული მოვლენის დროის ინფორმაციით. მხარდაჭერილია სიმღერის, თანმიმდევრობისა და ტრეკის სტრუქტურები, ტემპისა და დროის ხელმოწერის ინფორმაცია. ტრეკის სახელები და სხვა აღწერითი ინფორმაცია შეიძლება შენახული იყოს MIDI მონაცემებთან ერთად. ეს ფორმატი მხარს უჭერს მრავალ ტრეკს და მრავალ თანმიმდევრობას, ამიტომ თუ პროგრამის მომხმარებელი, რომელიც მხარს უჭერს მრავალ ტრეკს, აპირებს ფაილის სხვაზე გადატანას, ამ ფორმატს შეუძლია ამის გაკეთება.</font></font></p><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">სპეციფიკაცია განსაზღვრავს ფაილში გამოყენებულ 8-ბიტიან ორობით მონაცემთა ნაკადს. მონაცემების შენახვა შესაძლებელია ორობით ფაილში, ნიბიბილიზაცია, 7-ბიტიანი MIDI გადაცემისთვის 7-ბიტიანი ფორმატში გადაყვანა, Hex ASCII ფორმატში კონვერტაცია ან სიმბოლურად ბეჭდვადი ტექსტური ფაილის სახით გადათარგმნა. ეს სპეციფიკაცია განსაზღვრავს, თუ რა შედის 8-ბიტიან ნაკადში. ის არ განსაზღვრავს, თუ როგორ გადაიცემა MIDI ფაილი MIDI-ს საშუალებით.</font></font></p><h2 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a name="BM1_"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1 - თანმიმდევრობები, ტრეკები, ბლოკები: ფაილის ბლოკის სტრუქტურა</font></font></a></h2><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ამ დოკუმენტში, ბიტი 0 ნიშნავს ბაიტის ყველაზე ნაკლებად მნიშვნელოვან ბიტს, ხოლო ბიტი 7 - ყველაზე მნიშვნელოვანს.</font></font></p><h3 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a name="BM1_1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.1 - ცვლადი სიგრძის რაოდენობა</font></font></a></h3><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">MIDI ფაილებში ზოგიერთი რიცხვი წარმოდგენილია ცვლადი სიგრძის რაოდენობის სახით. ეს რიცხვები წარმოდგენილია 7 ბიტით თითო ბაიტზე, ყველაზე მნიშვნელოვანი ბიტები პირველ რიგში. ბოლო ბაიტის გარდა ყველა ბაიტს აქვს დაყენებული მე-7 ბიტი, ხოლო ბოლო ბაიტს აქვს წაშლილი მე-7 ბიტი. თუ რიცხვი 0-დან 127-მდეა, ის წარმოდგენილია ზუსტად ერთ ბაიტად.</font></font></p><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><b><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ცვლადი სიგრძის სიდიდეებად წარმოდგენილი რიცხვების რამდენიმე მაგალითი:</font></font></b></p><p style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-00000000 | 00
--- | --
-00000040 | 40
-0000007F | 7F
-00000080 | 81 00
-00002000 | C0 00
-00003FFF | FF 7F
-00004000 | 81 80 00
-00100000 | C0 80 00
-001FFFFF | FF FF 7F
-00200000 | 81 80 80 00
-08000000 | C0 80 80 00
-0ფფფფფფ | FF FF FF 7F
 
-</p><h3 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://aibolem.github.io/harmonyhelper/index.html" target="_top"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დაბრუნება CSW2-ის მთავარ გვერდზე</font></font></a></h3><font dir="auto" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">დასასრული.</font></font><!--EndFragment-->
-</body>
-</html>სტანდარტული MIDI ფაილის ფორმატის სპეციფიკაცია 1.1, განახლებული
+
+სტანდარტული MIDI ფაილის ფორმატის სპეციფიკაცია 1.1, განახლებული
 [უკან](https://aibolem.github.io/harmonyhelper/doc/index.html)
 აბსტრაქტული.
 სტანდარტული MIDI ფაილის ფორმატის დეტალური სპეციფიკაცია
@@ -976,312 +971,312 @@ FF <ტიპი> <სიგრძე> <ბაიტები>
 3 - მეტა-მოვლენები
 აქ განსაზღვრულია რამდენიმე მეტა-მოვლენა. ყველა პროგრამისთვის ყველა მეტა-მოვლენის მხარდაჭერა სავალდებულო არ არის.
 
-In the syntax descriptions for each of the meta-events a set of conventions is used to describe parameters of the events. The FF which begins each event, the type of each event, and the lengths of events which do not have a variable amount of data are given directly in hexadecimal. A notation such as dd or se, which consists of two lower-case letters, mnemonically represents an 8-bit value. Four identical lower-case letters such as wwww mnemonically refer to a 16-bit value, stored most-significant-byte first. Six identical lower-case letters such as tttttt refer to a 24-bit value, stored most-significant-byte first. The notation len refers to the length portion of the meta-event syntax, that is, a number, stored as a variable- length quantity, which specifies how many bytes (possibly text) data were just specified by the length.
+თითოეული მეტა-მოვლენის სინტაქსის აღწერილობებში მოვლენების პარამეტრების აღსაწერად გამოიყენება კონვენციების ერთობლიობა. თითოეული მოვლენის დაწყების FF, თითოეული მოვლენის ტიპი და იმ მოვლენების ხანგრძლივობა, რომლებსაც არ აქვთ მონაცემების ცვლადი რაოდენობა, მოცემულია პირდაპირ თექვსმეტობით ფორმატში. ისეთი ნოტაცია, როგორიცაა dd ან se, რომელიც შედგება ორი პატარა ასოსგან, მნემონიკურად წარმოადგენს 8-ბიტიან მნიშვნელობას. ოთხი იდენტური პატარა ასო, როგორიცაა wwww, მნემონიკურად მიუთითებს 16-ბიტიან მნიშვნელობაზე, რომელიც ინახება ყველაზე მნიშვნელოვანი ბაიტით. ექვსი იდენტური პატარა ასო, როგორიცაა tttttt, მიუთითებს 24-ბიტიან მნიშვნელობაზე, რომელიც ინახება ყველაზე მნიშვნელოვანი ბაიტით. ნოტაცია len ეხება მეტა-მოვლენის სინტაქსის სიგრძის ნაწილს, ანუ რიცხვს, რომელიც ინახება ცვლადი სიგრძის სიდიდის სახით და განსაზღვრავს, თუ რამდენი ბაიტი (შესაძლოა ტექსტური) მონაცემი იყო მითითებული სიგრძით.
 
-In general, meta-events in a track which occur at the same time may occur in any order. If a copyright event is used, it should be placed as early as possible in the file, so it will be noticed easily. Sequence Number and Sequence/Track Name events, if present, must appear at time 0. An end-of- track event must occur as the last event in the track.
+ზოგადად, ტრეკში მეტა-მოვლენები, რომლებიც ერთდროულად ხდება, შეიძლება მოხდეს ნებისმიერი თანმიმდევრობით. თუ გამოიყენება საავტორო უფლებების მოვლენა, ის ფაილში რაც შეიძლება ადრე უნდა განთავსდეს, რათა ადვილად შესამჩნევი იყოს. თანმიმდევრობის ნომრის და თანმიმდევრობის/ტრეკების სახელის მოვლენები, თუ არსებობს, უნდა გამოჩნდეს 0 დროს. ტრეკის დასრულების მოვლენა უნდა მოხდეს, როგორც ტრეკში ბოლო მოვლენა.
 
-3.1 - Meta-Event Definitions
-FF 00 02 Sequence Number
-This optional event, which must occur at the beginning of a track, before any nonzero delta-times, and before any transmittable MIDI events, specifies the number of a sequence. In a format 2 MIDI File, it is used to identify each "pattern" so that a "song" sequence using the Cue message can refer to the patterns. If the ID numbers are omitted, the sequences' locations in order in the file are used as defaults. In a format 0 or 1 MIDI File, which only contain one sequence, this number should be contained in the first (or only) track. If transfer of several multitrack sequences is required, this must be done as a group of format 1 files, each with a different sequence number.
+3.1 - მეტა-მოვლენის განმარტებები
+FF 00 02 თანმიმდევრობის ნომერი
+ეს არასავალდებულო მოვლენა, რომელიც უნდა მოხდეს ტრეკის დასაწყისში, ნებისმიერი არანულოვანი დელტა-დროის წინ და ნებისმიერი გადამცემი MIDI მოვლენის წინ, განსაზღვრავს თანმიმდევრობის ნომერს. 2 ფორმატის MIDI ფაილში, ის გამოიყენება თითოეული „ნიმუშის“ იდენტიფიცირებისთვის, რათა „სიმღერის“ თანმიმდევრობამ Cue შეტყობინების გამოყენებით შეძლოს ნიმუშებზე მითითება. თუ ID ნომრები გამოტოვებულია, თანმიმდევრობების მდებარეობა ფაილში თანმიმდევრობით გამოიყენება ნაგულისხმევად. 0 ან 1 ფორმატის MIDI ფაილში, რომელიც შეიცავს მხოლოდ ერთ თანმიმდევრობას, ეს ნომერი უნდა იყოს პირველ (ან ერთადერთ) ტრეკში. თუ საჭიროა რამდენიმე მრავალტრეკიანი თანმიმდევრობის გადაცემა, ეს უნდა გაკეთდეს 1 ფორმატის ფაილების ჯგუფის სახით, თითოეულს განსხვავებული თანმიმდევრობის ნომრით.
 
-FF 01 len text Text Event
-Any amount of text describing anything. It is a good idea to put a text event right at the beginning of a track, with the name of the track, a description of its intended orchestration, and any other information which the user wants to put there. Text events may also occur at other times in a track, to be used as lyrics, or descriptions of cue points. The text in this event should be printable ASCII characters for maximum interchange. However, other character codes using the high-order bit may be used for interchange of files between different programs on the same computer which supports an extended character set. Programs on a computer which does not support non-ASCII characters should ignore those characters.
+FF 01 len text ტექსტური მოვლენა
+ტექსტის ნებისმიერი რაოდენობა, რომელიც აღწერს რაიმეს. კარგი იდეაა ტექსტური მოვლენის განთავსება ტრეკის დასაწყისში, ტრეკის სახელით, მისი დაგეგმილი ორკესტრის აღწერით და ნებისმიერი სხვა ინფორმაციით, რომლის განთავსებაც მომხმარებელს სურს. ტექსტური მოვლენები ასევე შეიძლება მოხდეს ტრეკის სხვა დროს, რათა გამოყენებულ იქნას როგორც ტექსტი ან საკვანძო წერტილების აღწერილობა. ამ მოვლენის ტექსტი უნდა იყოს დასაბეჭდი ASCII სიმბოლოებისგან მაქსიმალური ურთიერთგაცვლისთვის. თუმცა, სხვა სიმბოლოების კოდები, რომლებიც იყენებენ მაღალი რიგის ბიტს, შეიძლება გამოყენებულ იქნას ფაილების გაცვლისთვის იმავე კომპიუტერზე სხვადასხვა პროგრამებს შორის, რომლებიც მხარს უჭერენ გაფართოებულ სიმბოლოების ნაკრებს. პროგრამებმა კომპიუტერზე, რომლებიც არ მხარს უჭერენ არა-ASCII სიმბოლოებს, უნდა უგულებელყონ ეს სიმბოლოები.
 
-Meta-event types 01 through 0F are reserved for various types of text events, each of which meets the specification of text events (above) but is used for a different purpose:
+მეტა-მოვლენების ტიპები 01-დან 0F-მდე განკუთვნილია ტექსტური მოვლენების სხვადასხვა ტიპისთვის, რომელთაგან თითოეული აკმაყოფილებს ტექსტური მოვლენების სპეციფიკაციას (ზემოთ), მაგრამ გამოიყენება სხვადასხვა მიზნით:
 
-FF 02 len text Copyright Notice
-Contains a copyright notice as printable ASCII text. The notice should contain the characters (C), the year of the copyright, and the owner of the copyright. If several pieces of music are in the same MIDI File, all of the copyright notices should be placed together in this event so that it will be at the beginning of the file. This event should be the first event in the track chunk, at time 0.
+FF 02 len ტექსტი საავტორო უფლებების შესახებ შეტყობინება
+შეიცავს საავტორო უფლებების შესახებ შეტყობინებას დასაბეჭდი ASCII ტექსტის სახით. შეტყობინება უნდა შეიცავდეს სიმბოლოებს (C), საავტორო უფლებების წელს და საავტორო უფლებების მფლობელს. თუ რამდენიმე მუსიკალური ნაწარმოები ერთსა და იმავე MIDI ფაილშია, საავტორო უფლებების შესახებ ყველა შეტყობინება ერთად უნდა განთავსდეს ამ მოვლენაში ისე, რომ ის ფაილის დასაწყისში იყოს. ეს მოვლენა უნდა იყოს პირველი მოვლენა ტრეკის ნაწილში, 0 დროს.
 
-FF 03 len text Sequence/Track Name
-If in a format 0 track, or the first track in a format 1 file, the name of the sequence. Otherwise, the name of the track.
+FF 03 len text თანმიმდევრობის/ტრეკის სახელი
+თუ 0 ფორმატის ტრეკია, ან პირველი ტრეკი 1 ფორმატის ფაილშია, თანმიმდევრობის სახელი. სხვა შემთხვევაში, ტრეკის სახელი.
 
-FF 04 len text Instrument Name
-A description of the type of instrumentation to be used in that track. May be used with the MIDI Prefix meta-event to specify which MIDI channel the description applies to, or the channel may be specified as text in the event itself.
+FF 04 len text ინსტრუმენტის სახელი
+ამ ტრეკში გამოსაყენებელი ინსტრუმენტაციის ტიპის აღწერა. შეიძლება გამოყენებულ იქნას MIDI პრეფიქსის მეტა-ღონისძიებასთან ერთად იმის დასადგენად, თუ რომელ MIDI არხზე ვრცელდება აღწერა, ან არხი შეიძლება მითითებული იყოს ტექსტად თავად ღონისძიებაში.
 
-FF 05 len text Lyric
-A lyric to be sung. Generally, each syllable will be a separate lyric event which begins at the event's time.
+FF 05 len ტექსტი ლირიკა -
+შესასრულებელი ლირიკა. როგორც წესი, თითოეული მარცვალი წარმოადგენს ცალკე ლირიკულ მოვლენას, რომელიც იწყება ამ მოვლენის დროს.
 
-FF 06 len text Marker
-Normally in a format 0 track, or the first track in a format 1 file. The name of that point in the sequence, such as a rehearsal letter or section name ("First Verse", etc.)
+FF 06 len text მარკერი
+ჩვეულებრივ 0 ფორმატის ტრეკია, ან პირველი ტრეკი 1 ფორმატის ფაილში. თანმიმდევრობის ამ წერტილის სახელი, როგორიცაა რეპეტიციის წერილი ან სექციის სახელი („პირველი სტროფი“ და ა.შ.)
 
-FF 07 len text Cue Point
-A description of something happening on a film or video screen or stage at that point in the musical score ("Car crashes into house", "curtain opens", "she slaps his face", etc.)
+FF 07 len text Cue Point -
+მუსიკალური პარტიტურის ამ ეტაპზე კინოეკრანზე ან სცენაზე მიმდინარე მოვლენების აღწერა („მანქანა სახლს შეეჯახა“, „ფარდა იღება“, „ის სახეში ურტყამს“ და ა.შ.)
 
-FF 20 01 cc MIDI Channel Prefix
-The MIDI channel (0-15) contained in this event may be used to associate a MIDI channel with all events which follow, including System exclusive and meta-events. This channel is "effective" until the next normal MIDI event (which contains a channel) or the next MIDI Channel Prefix meta-event. If MIDI channels refer to "tracks", this message may be put into a format 0 file, keeping their non-MIDI data associated with a track. This capability is also present in Yamaha's ESEQ file format.
+FF 20 01 cc MIDI არხის პრეფიქსი.
+ამ მოვლენაში შემავალი MIDI არხი (0-15) შეიძლება გამოყენებულ იქნას MIDI არხის ყველა მომდევნო მოვლენასთან დასაკავშირებლად, მათ შორის სისტემის ექსკლუზიურ და მეტა-მოვლენებთან. ეს არხი „ეფექტურია“ შემდეგ ნორმალურ MIDI მოვლენამდე (რომელიც შეიცავს არხს) ან შემდეგ MIDI არხის პრეფიქსის მეტა-მოვლენამდე. თუ MIDI არხები „ტრეკებს“ ეხება, ეს შეტყობინება შეიძლება მოთავსდეს 0 ფორმატის ფაილში, მათი არა-MIDI მონაცემები კი ტრეკთან ასოცირებული დარჩება. ეს შესაძლებლობა ასევე არსებობს Yamaha-ს ESEQ ფაილის ფორმატში.
 
-FF 2F 00 End of Track
-This event is not optional. It is included so that an exact ending point may be specified for the track, so that an exact length is defined, which is necessary for tracks which are looped or concatenated.
+FF 2F 00 ტრეკის დასასრული
+ეს მოვლენა არ არის არჩევითი. ის ჩართულია იმისათვის, რომ ტრეკისთვის ზუსტი დასასრული წერტილი იყოს მითითებული და განისაზღვროს ზუსტი სიგრძე, რაც აუცილებელია მარყუჟიანი ან შეერთებული ტრეკებისთვის.
 
-FF 51 03 tttttt Set Tempo (in microseconds per MIDI quarter-note)
-This event indicates a tempo change. Another way of putting "microseconds per quarter-note" is "24ths of a microsecond per MIDI clock". Representing tempos as time per beat instead of beat per time allows absolutely exact long-term synchronisation with a time-based sync protocol such as SMPTE time code or MIDI time code. The amount of accuracy provided by this tempo resolution allows a four-minute piece at 120 beats per minute to be accurate within 500 usec at the end of the piece. Ideally, these events should only occur where MIDI clocks would be located -- this convention is intended to guarantee, or at least increase the likelihood, of compatibility with other synchronisation devices so that a time signature/tempo map stored in this format may easily be transferred to another device.
+FF 51 03 tttttttt ტემპის დაყენება (მიკროსეკუნდებში MIDI მეოთხედნოტზე)
+ეს მოვლენა მიუთითებს ტემპის ცვლილებაზე. „მიკროსეკუნდები მეოთხედნოტზე“ ჩაწერის კიდევ ერთი გზაა „მიკროსეკუნდის 24-ედი MIDI საათისთვის“. ტემპების წარმოდგენა დარტყმაზე დროის სახით და არა დარტყმაზე დროის მიხედვით, საშუალებას იძლევა აბსოლუტურად ზუსტი გრძელვადიანი სინქრონიზაციისა დროზე დაფუძნებული სინქრონიზაციის პროტოკოლით, როგორიცაა SMPTE დროის კოდი ან MIDI დროის კოდი. ამ ტემპის გარჩევადობით უზრუნველყოფილი სიზუსტის დონე საშუალებას იძლევა, რომ ოთხწუთიანი ნაწარმოები წუთში 120 დარტყმის სიხშირით იყოს ზუსტი ნაწარმოების ბოლოს 500 uec-ის ფარგლებში. იდეალურ შემთხვევაში, ეს მოვლენები უნდა მოხდეს მხოლოდ იქ, სადაც MIDI საათის საათები იქნება განთავსებული - ეს კონვენცია მიზნად ისახავს სხვა სინქრონიზაციის მოწყობილობებთან თავსებადობის გარანტიას ან სულ მცირე გაზრდის ალბათობას, რათა ამ ფორმატში შენახული დროის ხელმოწერის/ტემპის რუკა ადვილად გადაიტანოს სხვა მოწყობილობაზე.
 
-FF 54 05 hr mn se fr ff SMPTE Offset
-This event, if present, designates the SMPTE time at which the track chunk is supposed to start. It should be present at the beginning of the track, that is, before any nonzero delta-times, and before any transmittable MIDI events. the hour must be encoded with the SMPTE format, just as it is in MIDI Time Code. In a format 1 file, the SMPTE Offset must be stored with the tempo map, and has no meaning in any of the other tracks. The ff field contains fractional frames, in 100ths of a frame, even in SMPTE-based tracks which specify a different frame subdivision for delta-times.
+FF 54 05 სთ მნ სე fr ff SMPTE ოფსეტი
+ეს მოვლენა, თუ არსებობს, განსაზღვრავს SMPTE დროს, როდესაც ტრეკის ნაწილი უნდა დაიწყოს. ის უნდა იყოს წარმოდგენილი ტრეკის დასაწყისში, ანუ ნებისმიერი არანულოვანი დელტა-დროის წინ და ნებისმიერი გადამცემი MIDI მოვლენის წინ. საათი უნდა იყოს კოდირებული SMPTE ფორმატით, ისევე როგორც ეს არის MIDI დროის კოდში. 1 ფორმატის ფაილში, SMPTE ოფსეტი უნდა იყოს შენახული ტემპის რუკასთან ერთად და არ აქვს მნიშვნელობა სხვა ტრეკებში. ff ველი შეიცავს წილად კადრებს, კადრის მეასედებში, თუნდაც SMPTE-ზე დაფუძნებულ ტრეკებში, რომლებიც მიუთითებენ დელტა-დროისთვის კადრის განსხვავებულ ქვედანაყოფს.
 
-FF 58 04 nn dd cc bb Time Signature
-The time signature is expressed as four numbers. nn and dd represent the numerator and denominator of the time signature as it would be notated. The denominator is a negative power of two: 2 represents a quarter-note, 3 represents an eighth-note, etc. The cc parameter expresses the number of MIDI clocks in a metronome click. The bb parameter expresses the number of notated 32nd-notes in a MIDI quarter-note (24 MIDI clocks). This was added because there are already multiple programs which allow a user to specify that what MIDI thinks of as a quarter-note (24 clocks) is to be notated as, or related to in terms of, something else.
+FF 58 04 nn dd cc bb დროის ნიშანი
+დროის ნიშანი გამოისახება ოთხი რიცხვით. nn და dd წარმოადგენს დროის ნიშანის მრიცხველს და მნიშვნელს, როგორც ეს აღინიშნებოდა. მნიშვნელი არის ორის უარყოფითი ხარისხი: 2 წარმოადგენს მეოთხედნოტს, 3 წარმოადგენს მერვედნოტს და ა.შ. cc პარამეტრი გამოხატავს MIDI საათების რაოდენობას მეტრონომის დაწკაპუნებისას. bb პარამეტრი გამოხატავს MIDI მეოთხედნოტში (24 MIDI საათი) ნოტირებული 32-ე ნოტების რაოდენობას. ეს დაემატა იმიტომ, რომ უკვე არსებობს მრავალი პროგრამა, რომელიც მომხმარებელს საშუალებას აძლევს მიუთითოს, რომ ის, რასაც MIDI მეოთხედნოტად (24 საათი) აღიქვამს, უნდა ჩაიწეროს, როგორც ან მასთან დაკავშირებული იყოს სხვა რამ.
 
-Therefore, the complete event for 6/8 time, where the metronome clicks every three eighth-notes, but there are 24 clocks per quarter-note, 72 to the bar, would be (in hex):
+ამგვარად, 6/8 ტაქტისთვის სრული მოვლენა, სადაც მეტრონომი ყოველ სამ მერვედნოტზე აწკაპუნებს, მაგრამ თითოეულ მეოთხედნოტზე 24 საათია, ტაქტამდე 72, ასეთი იქნება (ექვსკუთხედში):
 
 FF 58 04 06 03 24 08
 
-That is, 6/8 time (8 is 2 to the 3rd power, so this is 06 03), 36 MIDI clocks per dotted-quarter (24 hex!), and eight notated 32nd-notes per quarter-note.
+ანუ, 6/8 დრო (8 არის 2 მესამე ხარისხში, ამიტომ ეს არის 06 03), 36 MIDI საათი წყვეტილ მეოთხედზე (24 ექვსკუთხედი!) და რვა ნოტირებული 32-ე ნოტი თითო მეოთხედ ნოტზე.
 
 FF 59 02 sf mi Key Signature
-sf = -7: 7 flats
-sf = -1: 1 flat
-sf = 0: key of C
-sf = 1: 1 sharp
-sf = 7: 7 sharps
-mi = 0: major key
-mi = 1: minor key
-FF 7F len data Sequencer Specific Meta-Event
-Special requirements for particular sequencers may use this event type: the first byte or bytes of data is a manufacturer ID (these are one byte, or if the first byte is 00, three bytes). As with MIDI System Exclusive, manufacturers who define something using this meta-event should publish it so that others may be used by a sequencer which elects to use this as its only file format; sequencers with their established feature-specific formats should probably stick to the standard features when using this format.
+sf = -7: 7 ბემოლი
+sf = -1: 1 ბემოლი
+sf = 0: C-ს ტონალობა
+sf = 1: 1 დირექტი
+sf = 7: 7 დირექტი
+მი = 0: მაჟორული ტონალობა
+მი = 1: მინორული ტონალობა
+FF 7F len data სეკვენსერის სპეციფიკური მეტა-მოვლენა
+კონკრეტული სეკვენსერებისთვის სპეციალურ მოთხოვნებში შეიძლება გამოყენებული იქნას ამ ტიპის მოვლენა: მონაცემთა პირველი ბაიტი ან ბაიტები არის მწარმოებლის ID (ეს არის ერთი ბაიტი, ან თუ პირველი ბაიტი არის 00, სამი ბაიტი). MIDI System Exclusive-ის მსგავსად, მწარმოებლებმა, რომლებიც განსაზღვრავენ რაიმეს ამ მეტა-მოვლენის გამოყენებით, უნდა გამოაქვეყნონ ის, რათა სეკვენსერმა, რომელიც ირჩევს ამის გამოყენებას, როგორც ერთადერთ ფაილის ფორმატად, სხვების გამოყენება შეძლოს; სეკვენსერებმა თავიანთი დადგენილი ფუნქციების სპეციფიკური ფორმატებით, ალბათ, უნდა დაიცვან სტანდარტული ფუნქციები ამ ფორმატის გამოყენებისას.
 
-[See Appendix 2 - Program Fragments and Example MIDI Files](https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA2_) for an example midi file.
+MIDI ფაილის მაგალითისთვის [იხილეთ დანართი 2 - პროგრამის ფრაგმენტები და MIDI ფაილების მაგალითი .](https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA2_)
 
-Appendix 1 - MIDI Messages
-A MIDI message is made up of an eight-bit status byte which is generally followed by one or two data bytes. There are a number of different types of MIDI messages. At the highest level, MIDI messages are classified as being either Channel Messages or System Messages. Channel messages are those which apply to a specific Channel, and the Channel number is included in the status byte for these messages. System messages are not Channel specific, and no Channel number is indicated in their status bytes.
+დანართი 1 - MIDI შეტყობინებები
+MIDI შეტყობინება შედგება რვაბიტიანი სტატუსის ბაიტისგან, რომელსაც, როგორც წესი, მოსდევს ერთი ან ორი მონაცემთა ბაიტი. არსებობს MIDI შეტყობინებების რამდენიმე განსხვავებული ტიპი. უმაღლეს დონეზე, MIDI შეტყობინებები კლასიფიცირდება როგორც არხის შეტყობინებები ან სისტემური შეტყობინებები. არხის შეტყობინებები არის ის შეტყობინებები, რომლებიც ეხება კონკრეტულ არხს და არხის ნომერი შედის ამ შეტყობინებების სტატუსის ბაიტში. სისტემური შეტყობინებები არ არის სპეციფიკური არხისთვის და მათ სტატუსის ბაიტებში არხის ნომერი მითითებული არ არის.
 
-Channel Messages may be further classified as being either Channel Voice Messages, or Mode Messages. Channel Voice Messages carry musical performance data, and these messages comprise most of the traffic in a typical MIDI data stream. Channel Mode messages affect the way a receiving instrument will respond to the Channel Voice messages.
+არხის შეტყობინებები შეიძლება შემდგომში კლასიფიცირდეს, როგორც არხის ხმოვანი შეტყობინებები ან რეჟიმის შეტყობინებები. არხის ხმოვანი შეტყობინებები შეიცავს მუსიკალური შესრულების მონაცემებს და ეს შეტყობინებები ტიპიური MIDI მონაცემთა ნაკადის ტრაფიკის უმეტეს ნაწილს შეადგენს. არხის რეჟიმის შეტყობინებები გავლენას ახდენს იმაზე, თუ როგორ უპასუხებს მიმღები ინსტრუმენტი არხის ხმოვან შეტყობინებებს.
 
-MIDI System Messages are classified as being System Common Messages, System Real Time Messages, or System Exclusive Messages. System Common messages are intended for all receivers in the system. System Real Time messages are used for synchronisation between clock-based MIDI components. System Exclusive messages include a Manufacturer's Identification (ID) code, and are used to transfer any number of data bytes in a format specified by the referenced manufacturer.
+MIDI სისტემის შეტყობინებები კლასიფიცირდება როგორც სისტემის საერთო შეტყობინებები, სისტემის რეალურ დროში შეტყობინებები ან სისტემის ექსკლუზიური შეტყობინებები. სისტემის საერთო შეტყობინებები განკუთვნილია სისტემაში არსებული ყველა მიმღებისთვის. სისტემის რეალურ დროში შეტყობინებები გამოიყენება საათზე დაფუძნებულ MIDI კომპონენტებს შორის სინქრონიზაციისთვის. სისტემის ექსკლუზიური შეტყობინებები მოიცავს მწარმოებლის იდენტიფიკაციის (ID) კოდს და გამოიყენება მონაცემთა ბაიტების ნებისმიერი რაოდენობის გადასაცემად მითითებული მწარმოებლის მიერ მითითებულ ფორმატში.
 
-Appendix 1.1 - Table of Major MIDI Messages
-Channel Voice Messages
-Status
+დანართი 1.1 - ძირითადი MIDI შეტყობინებების ცხრილი
+არხის ხმოვანი შეტყობინებები
+სტატუსი
 D7----D0
-nnnn is the MIDI channel no.	Data Byte(s)
-D7----D0	Description
-1000nnnn	0kkkkkkk
-0vvvvvvv	Note Off event.
-This message is sent when a note is released (ended).
-(kkkkkkk) is the key (note) number.
-(vvvvvvv) is the velocity.
-1001nnnn	0kkkkkkk
-0vvvvvvv	Note On event.
-This message is sent when a note is depressed (start).
-(kkkkkkk) is the key (note) number.
-(vvvvvvv) is the velocity.
-1010nnnn	0kkkkkkk
-0vvvvvvv	Polyphonic Key Pressure (Aftertouch).
-This message is most often sent by pressing down on the key after it "bottoms out".
-(kkkkkkk) is the key (note) number.
-(vvvvvvv) is the pressure value.
-1011nnnn	0ccccccc
-0vvvvvvv	Control Change.
-This message is sent when a controller value changes. Controllers include devices such as pedals and levers. Certain controller numbers are reserved for specific purposes. See Channel Mode Messages.
-(ccccccc) is the controller number.
-(vvvvvvv) is the new value.
-1100nnnn	0ppppppp	Program Change.
-This message sent when the patch number changes.
-(ppppppp) is the new program number.
-1101nnnn	0vvvvvvv	Channel Pressure (After-touch).
-This message is most often sent by pressing down on the key after it "bottoms out". This message is different from polyphonic after-touch. Use this message to send the single greatest pressure value (of all the current depressed keys).
-(vvvvvvv) is the pressure value.
-1110nnnn	0lllllll
-0mmmmmmm	Pitch Wheel Change.
-This message is sent to indicate a change in the pitch wheel. The pitch wheel is measured by a fourteen bit value. Centre (no pitch change) is 2000H. Sensitivity is a function of the transmitter.
-(lllllll) are the least significant 7 bits.
-(mmmmmmm) are the most significant 7 bits.
-Channel Mode Messages (See also Control Change, above)
-1011nnnn	0ccccccc
-0vvvvvvv	Channel Mode Messages.
-This the same code as the Control Change (above), but implements Mode control by using reserved controller numbers. The numbers are:
-Local Control.
-When Local Control is Off, all devices on a given channel will respond only to data received over MIDI. Played data, etc. will be ignored. Local Control On restores the functions of the normal controllers.
-c = 122, v = 0: Local Control Off
-c = 122, v = 127: Local Control On
-All Notes Off.
-When an All Notes Off is received all oscillators will turn off.
-c = 123, v = 0: All Notes Off
-c = 124, v = 0: Omni Mode Off
-c = 125, v = 0: Omni Mode On
-c = 126, v = M: Mono Mode On (Poly Off) where M is the number of channels (Omni Off) or 0 (Omni On)
-c = 127, v = 0: Poly Mode On (Mono Off) (Note: These four messages also cause All Notes Off)
+nnnn არის MIDI არხის ნომერი.	მონაცემთა ბაიტი(ები)
+D7----D0	აღწერა
+1000nnnn	0კკკკკკ
+0ვვვვვვვვვ	ნოტის გამორთვის მოვლენა.
+ეს შეტყობინება იგზავნება ნოტის გაშვების (დასრულების) დროს.
+(kkkkkkk) არის კლავიშის (ნოტის) ნომერი.
+(vvvvvvvv) არის სიჩქარე.
+1001nnnn	0კკკკკკ
+0ვვვვვვვვვ	ნოტის ჩართვის მოვლენა.
+ეს შეტყობინება იგზავნება, როდესაც ნოტი დაჭერილია (დაწყება).
+(kkkkkkk) არის ნოტის კლავიშის ნომერი.
+(vvvvvvvv) არის სიჩქარე.
+1010nnnn	0კკკკკკ
+0ვვვვვვვვვ	პოლიფონიური კლავიშის წნევა (Aftertouch).
+ეს შეტყობინება ყველაზე ხშირად იგზავნება კლავიშზე დაჭერით მას შემდეგ, რაც ის „დაბალ წერტილს“ მიაღწევს.
+(kkkkkkk) არის კლავიშის (ნოტის) ნომერი.
+(vvvvvvvv) არის წნევის მნიშვნელობა.
+1011nnnn	0cccccccc
+0vvvvvvvv	კონტროლის ცვლილება.
+ეს შეტყობინება იგზავნება, როდესაც კონტროლერის მნიშვნელობა იცვლება. კონტროლერები მოიცავს ისეთ მოწყობილობებს, როგორიცაა პედლები და ბერკეტები. კონტროლერის გარკვეული ნომრები დაცულია კონკრეტული მიზნებისთვის. იხილეთ არხის რეჟიმის შეტყობინებები.
+(ccccccc) არის კონტროლერის ნომერი.
+(vvvvvvvv) არის ახალი მნიშვნელობა.
+1100nnnn	0pppppppp	პროგრამის ცვლილება.
+ეს შეტყობინება იგზავნება, როდესაც პატჩის ნომერი იცვლება.
+(pppppppp) არის პროგრამის ახალი ნომერი.
+1101nnnn	0vvvvvvvv	არხის წნევა (შეხების შემდეგ).
+ეს შეტყობინება ყველაზე ხშირად იგზავნება ღილაკზე დაჭერით მას შემდეგ, რაც ის „დაბალ წერტილს“ მიაღწევს. ეს შეტყობინება განსხვავდება პოლიფონიური შეხების შემდეგ. გამოიყენეთ ეს შეტყობინება ყველაზე დიდი წნევის მნიშვნელობის გასაგზავნად (ყველა მიმდინარე დაჭერილი კლავიშიდან).
+(vvvvvvvv) არის წნევის მნიშვნელობა.
+1110nnnn	0ლლლლლ
+0მმმმმმმ	სიმაღლის ბორბლის ცვლილება.
+ეს შეტყობინება იგზავნება სიმაღლის ბორბლის ცვლილების აღსანიშნავად. სიმაღლის ბორბალი იზომება თოთხმეტი ბიტიანი მნიშვნელობით. ცენტრი (სიმაღლის ცვლილების გარეშე) არის 2000H. მგრძნობელობა გადამცემის ფუნქციაა.
+(llllllll) არის ყველაზე ნაკლებად მნიშვნელოვანი 7 ბიტი.
+(mmmmmmm) არის ყველაზე მნიშვნელოვანი 7 ბიტი.
+არხის რეჟიმის შეტყობინებები (იხილეთ აგრეთვე კონტროლის ცვლილება, ზემოთ)
+1011nnnn	0cccccccc
+0vvvvvvvv	არხის რეჟიმის შეტყობინებები.
+ეს იგივე კოდია, რაც კონტროლის ცვლილება (ზემოთ), მაგრამ რეჟიმის კონტროლს რეზერვირებული კონტროლერის ნომრების გამოყენებით ახორციელებს. ნომრებია:
+ლოკალური კონტროლი.
+როდესაც ლოკალური კონტროლი გამორთულია, მოცემულ არხზე არსებული ყველა მოწყობილობა მხოლოდ MIDI-ით მიღებულ მონაცემებზე რეაგირებს. დაკრული მონაცემები და ა.შ. იგნორირებული იქნება. ლოკალური კონტროლი ჩართულია - აღადგენს ჩვეულებრივი კონტროლერების ფუნქციებს.
+c = 122, v = 0: ლოკალური კონტროლი გამორთულია
+c = 122, v = 127: ლოკალური კონტროლი ჩართულია
+ყველა ნოტი გამორთულია.
+როდესაც მიიღება ყველა ნოტი გამორთული, ყველა ოსცილატორი გამოირთვება.
+c = 123, v = 0: ყველა ნოტი გამორთულია
+c = 124, v = 0: Omni რეჟიმი გამორთულია
+c = 125, v = 0: Omni რეჟიმი ჩართულია
+c = 126, v = M: მონო რეჟიმი ჩართულია (პოლი გამორთულია), სადაც M არის არხების რაოდენობა (ომნი გამორთულია) ან 0 (ომნი ჩართულია)
+c = 127, v = 0: პოლი რეჟიმი ჩართულია (მონო გამორთულია) (შენიშვნა: ეს ოთხი შეტყობინება ასევე იწვევს ყველა ნოტის გამორთვას)
 
-System Common Messages
-11110000	0iiiiiii
-0ddddddd
+სისტემის საერთო შეტყობინებები
+11110000	0იიიიიი
+0დდდდდდ
 ..
 ..
-0ddddddd
-11110111	System Exclusive.
-This message makes up for all that MIDI doesn't support. (iiiiiii) is usually a seven-bit Manufacturer's I.D. code. If the synthesiser recognises the I.D. code as its own, it will listen to the rest of the message (ddddddd). Otherwise, the message will be ignored. System Exclusive is used to send bulk dumps such as patch parameters and other non-spec data. (Note: Real-Time messages ONLY may be interleaved with a System Exclusive.) This message also is used for extensions called Universal Exclusive Messages.
-11110001	 	Undefined.
-11110010	0lllllll
-0mmmmmmm	Song Position Pointer.
-This is an internal 14 bit register that holds the number of MIDI beats (1 beat= six MIDI clocks) since the start of the song. l is the LSB, m the MSB.
-11110011	0sssssss	Song Select.
-The Song Select specifies which sequence or song is to be played.
-11110100	 	Undefined.
-11110101	 	Undefined.
-11110110	 	Tune Request.
-Upon receiving a Tune Request, all analog synthesisers should tune their oscillators.
-11110111	 	End of Exclusive.
-Used to terminate a System Exclusive dump (see above).
-System Real-Time Messages
-11111000	 	Timing Clock.
-Sent 24 times per quarter note when synchronisation is required.
-11111001	 	Undefined.
-11111010	 	Start.
-Start the current sequence playing. (This message will be followed with Timing Clocks).
-11111011	 	Continue.
-Continue at the point the sequence was Stopped.
-11111100	 	Stop.
-Stop the current sequence.
-11111101	 	Undefined.
-11111110	 	Active Sensing.
-Use of this message is optional. When initially sent, the receiver will expect to receive another Active Sensing message each 300ms (max), or it will be assume that the connection has been terminated. At termination, the receiver will turn off all voices and return to normal (non-active sensing) operation.
-11111111	 	Reset.
-Reset all receivers in the system to power-up status. This should be used sparingly, preferably under manual control. In particular, it should not be sent on power-up.
-In a MIDI file this is used as an escape to introduce <meta events>.
-Appendix 1.2 - Table of MIDI Controller Messages (Data Bytes)
-The following table lists the MIDI Controller messages in numerical (binary) order.
+0დდდდდდ
+11110111	სისტემის ექსკლუზიური.
+ეს შეტყობინება ანაზღაურებს ყველაფერს, რასაც MIDI არ უჭერს მხარს. (iiiiiii) ჩვეულებრივ შვიდბიტიანი მწარმოებლის ID კოდია. თუ სინთეზატორი ID კოდს საკუთარად ამოიცნობს, ის მოუსმენს შეტყობინების დანარჩენ ნაწილს (dddddddd). წინააღმდეგ შემთხვევაში, შეტყობინება იგნორირებული იქნება. სისტემის ექსკლუზიური გამოიყენება მასიური დამპების გასაგზავნად, როგორიცაა პატჩის პარამეტრები და სხვა არასპეციფიკაციური მონაცემები. (შენიშვნა: მხოლოდ რეალურ დროში შეტყობინებები შეიძლება იყოს გადაჯაჭვული სისტემის ექსკლუზიურთან.) ეს შეტყობინება ასევე გამოიყენება გაფართოებებისთვის, რომლებსაც უნივერსალური ექსკლუზიური შეტყობინებები ეწოდება.
+11110001	 	განუსაზღვრელი.
+11110010	0ლლლლლ
+0მმმმმმმ	სიმღერის პოზიციის მაჩვენებელი.
+ეს არის შიდა 14-ბიტიანი რეგისტრი, რომელიც ინახავს MIDI დარტყმების რაოდენობას (1 დარტყმა = ექვსი MIDI საათი) სიმღერის დაწყებიდან. l არის LSB, m არის MSB.
+11110011	0სსსსსს	სიმღერის არჩევა.
+სიმღერის არჩევა განსაზღვრავს, თუ რომელი თანმიმდევრობა ან სიმღერა უნდა დაიკრას.
+11110100	 	განუსაზღვრელი.
+11110101	 	განუსაზღვრელი.
+11110110	 	რეგულირების მოთხოვნა.
+რეგულირების მოთხოვნის მიღებისთანავე, ყველა ანალოგურმა სინთეზატორმა უნდა ააწყოს თავისი ოსცილატორები.
+11110111	 	ექსკლუზიურობის დასასრული.
+გამოიყენება სისტემის ექსკლუზიური დემპინგის დასასრულებლად (იხილეთ ზემოთ).
+სისტემის რეალურ დროში შეტყობინებები
+11111000	 	დროის საათი.
+იგზავნება 24-ჯერ თითო კვარტალში, როდესაც სინქრონიზაციაა საჭირო.
+11111001	 	განუსაზღვრელი.
+11111010	 	დაწყება.
+მიმდინარე თანმიმდევრობის დაკვრის დაწყება. (ამ შეტყობინებას მოჰყვება დროის საათები).
+11111011	 	განაგრძეთ.
+განაგრძეთ იმ წერტილში, სადაც თანმიმდევრობა შეჩერდა.
+11111100	 	გაჩერება.
+მიმდინარე თანმიმდევრობის შეჩერება.
+11111101	 	განუსაზღვრელი.
+11111110	 	აქტიური სენსორული შეტყობინება.
+ამ შეტყობინების გამოყენება არჩევითია. თავდაპირველად გაგზავნისას, მიმღები ყოველ 300 მილიწამში (მაქსიმუმ) მოელის კიდევ ერთ აქტიური სენსორულ შეტყობინებას, წინააღმდეგ შემთხვევაში ჩაითვლება, რომ კავშირი შეწყვეტილია. კავშირის შეწყვეტისას, მიმღები გამორთავს ყველა ხმას და დაუბრუნდება ნორმალურ (არააქტიური სენსორული) ოპერაციას.
+111111111	 	გადატვირთვა.
+სისტემაში არსებული ყველა მიმღების ჩართვა/გამორთვის მდგომარეობაში დაბრუნება. ეს ფუნქცია უნდა იქნას გამოყენებული მცირე რაოდენობით, სასურველია ხელით მართვის ქვეშ. კერძოდ, ის არ უნდა გაიგზავნოს ჩართვისას.
+MIDI ფაილში ეს ფუნქცია გამოიყენება როგორც გაქცევის ველი <meta events>-ის შესატანად.
+დანართი 1.2 - MIDI კონტროლერის შეტყობინებების ცხრილი (მონაცემთა ბაიტები)
+შემდეგ ცხრილში მოცემულია MIDI კონტროლერის შეტყობინებები რიცხვითი (ორობითი) თანმიმდევრობით.
 
-2nd Byte Value	Function	3rd Byte
-Binary	Hex	Dec	 	Value	Use
-00000000	00	0	Bank Select	0-127	MSB
-00000001	01	1	* Modulation wheel	0-127	MSB
-00000010	02	2	Breath control	0-127	MSB
-00000011	03	3	Undefined	0-127	MSB
-00000100	04	4	Foot controller	0-127	MSB
-00000101	05	5	Portamento time	0-127	MSB
-00000110	06	6	Data Entry	0-127	MSB
-00000111	07	7	* Channel Volume (formerly Main Volume)	0-127	MSB
-00001000	08	8	Balance	0-127	MSB
-00001001	09	9	Undefined	0-127	MSB
-00001010	0A	10	* Pan	0-127	MSB
-00001011	0B	11	* Expression Controller	0-127	MSB
-00001100	0C	12	Effect control 1	0-127	MSB
-00001101	0D	13	Effect control 2	0-127	MSB
-00001110	0E	14	Undefined	0-127	MSB
-00001111	0F	15	Undefined	0-127	MSB
-00010000	10	16	General Purpose Controller #1	0-127	MSB
-00010001	11	17	General Purpose Controller #2	0-127	MSB
-00010010	12	18	General Purpose Controller #3	0-127	MSB
-00010011	13	19	General Purpose Controller #4	0-127	MSB
-00010100	14	20	Undefined	0-127	MSB
-00010101	15	21	Undefined	0-127	MSB
-00010110	16	22	Undefined	0-127	MSB
-00010111	17	23	Undefined	0-127	MSB
-00011000	18	24	Undefined	0-127	MSB
-00011001	19	25	Undefined	0-127	MSB
-00011010	1A	26	Undefined	0-127	MSB
-00011011	1B	27	Undefined	0-127	MSB
-00011100	1C	28	Undefined	0-127	MSB
-00011101	1D	29	Undefined	0-127	MSB
-00011110	1E	30	Undefined	0-127	MSB
-00011111	1F	31	Undefined	0-127	MSB
-00100000	20	32	Bank Select	0-127	LSB
-00100001	21	33	Modulation wheel	0-127	LSB
-00100010	22	34	Breath control	0-127	LSB
-00100011	23	35	Undefined	0-127	LSB
-00100100	24	36	Foot controller	0-127	LSB
-00100101	25	37	Portamento time	0-127	LSB
-00100110	26	38	Data entry	0-127	LSB
-00100111	27	39	Channel Volume (formerly Main Volume)	0-127	LSB
-00101000	28	40	Balance	0-127	LSB
-00101001	29	41	Undefined	0-127	LSB
-00101010	2A	42	Pan	0-127	LSB
-00101011	2B	43	Expression Controller	0-127	LSB
-00101100	2C	44	Effect control 1	0-127	LSB
-00101101	2D	45	Effect control 2	0-127	LSB
-00101110	2E	46	Undefined	0-127	LSB
-00101111	2F	47	Undefined	0-127	LSB
-00110000	30	48	General Purpose Controller #1	0-127	LSB
-00110001	31	49	General Purpose Controller #2	0-127	LSB
-00110010	32	50	General Purpose Controller #3	0-127	LSB
-00110011	33	51	General Purpose Controller #4	0-127	LSB
-00110100	34	52	Undefined	0-127	LSB
-00110101	35	53	Undefined	0-127	LSB
-00110110	36	54	Undefined	0-127	LSB
-00110111	37	55	Undefined	0-127	LSB
-00111000	38	56	Undefined	0-127	LSB
-00111001	39	57	Undefined	0-127	LSB
-00111010	3A	58	Undefined	0-127	LSB
-00111011	3B	59	Undefined	0-127	LSB
-00111100	3C	60	Undefined	0-127	LSB
-00111101	3D	61	Undefined	0-127	LSB
-00111110	3E	62	Undefined	0-127	LSB
-00111111	3F	63	Undefined	0-127	LSB
-01000000	40	64	* Damper pedal on/off (Sustain)	<63=off	>64=on
-01000001	41	65	Portamento on/off	<63=off	>64=on
-01000010	42	66	Sustenuto on/off	<63=off	>64=on
-01000011	43	67	Soft pedal on/off	<63=off	>64=on
-01000100	44	68	Legato Footswitch	<63=off	>64=on
-01000101	45	69	Hold 2	<63=off	>64=on
-01000110	46	70	Sound Controller 1 (Sound Variation)	0-127	LSB
-01000111	47	71	Sound Controller 2 (Timbre)	0-127	LSB
-01001000	48	72	Sound Controller 3 (Release Time)	0-127	LSB
-01001001	49	73	Sound Controller 4 (Attack Time)	0-127	LSB
-01001010	4A	74	Sound Controller 5 (Brightness)	0-127	LSB
-01001011	4B	75	Sound Controller 6	0-127	LSB
-01001100	4C	76	Sound Controller 7	0-127	LSB
-01001101	4D	77	Sound Controller 8	0-127	LSB
-01001110	4E	78	Sound Controller 9	0-127	LSB
-01001111	4F	79	Sound Controller 10	0-127	LSB
-01010000	50	80	General Purpose Controller #5	0-127	LSB
-01010001	51	81	General Purpose Controller #6	0-127	LSB
-01010010	52	82	General Purpose Controller #7	0-127	LSB
-01010011	53	83	General Purpose Controller #8	0-127	LSB
-01010100	54	84	Portamento Control	0-127	Source Note
-01010101	55	85	Undefined	0-127	LSB
-01010110	56	86	Undefined	0-127	LSB
-01010111	57	87	Undefined	0-127	LSB
-01011000	58	88	Undefined	0-127	LSB
-01011001	59	89	Undefined	0-127	LSB
-01011010	5A	90	Undefined	0-127	LSB
-01011011	5B	91	Effects 1 Depth	0-127	LSB
-01011100	5C	92	Effects 2 Depth	0-127	LSB
-01011101	5D	93	Effects 3 Depth	0-127	LSB
-01011110	5E	94	Effects 4 Depth	0-127	LSB
-01011111	5F	95	Effects 5 Depth	0-127	LSB
+მე-2 ბაიტის მნიშვნელობა	ფუნქცია	მესამე ბაიტი
+ორობითი	ექვსკუთხა	დეკ	 	ღირებულება	გამოყენება
+00000000	00	0	ბანკის შერჩევა	0-127	MSB
+00000001	01	1	* მოდულაციის ბორბალი	0-127	MSB
+00000010	02	2	სუნთქვის კონტროლი	0-127	MSB
+00000011	03	3	განუსაზღვრელი	0-127	MSB
+00000100	04	4	ფეხის კონტროლერი	0-127	MSB
+00000101	05	5	პორტამენტოს დრო	0-127	MSB
+00000110	06	6	მონაცემთა შეყვანა	0-127	MSB
+00000111	07	7	* არხის ხმა (ყოფილი მთავარი ხმა)	0-127	MSB
+00001000	08	8	ბალანსი	0-127	MSB
+00001001	09	9	განუსაზღვრელი	0-127	MSB
+00001010	0A	10	* პან	0-127	MSB
+00001011	0B	11	* გამოხატვის კონტროლერი	0-127	MSB
+00001100	0C	12	ეფექტის კონტროლი 1	0-127	MSB
+00001101	0D	13	ეფექტის კონტროლი 2	0-127	MSB
+00001110	0E	14	განუსაზღვრელი	0-127	MSB
+00001111	0F	15	განუსაზღვრელი	0-127	MSB
+00010000	10	16	ზოგადი დანიშნულების კონტროლერი #1	0-127	MSB
+00010001	11	17	ზოგადი დანიშნულების კონტროლერი #2	0-127	MSB
+00010010	12	18	ზოგადი დანიშნულების კონტროლერი #3	0-127	MSB
+00010011	13	19	ზოგადი დანიშნულების კონტროლერი #4	0-127	MSB
+00010100	14	20	განუსაზღვრელი	0-127	MSB
+00010101	15	21	განუსაზღვრელი	0-127	MSB
+00010110	16	22	განუსაზღვრელი	0-127	MSB
+00010111	17	23	განუსაზღვრელი	0-127	MSB
+00011000	18	24	განუსაზღვრელი	0-127	MSB
+00011001	19	25	განუსაზღვრელი	0-127	MSB
+00011010	1ა	26	განუსაზღვრელი	0-127	MSB
+00011011	1ბ	27	განუსაზღვრელი	0-127	MSB
+00011100	1C	28	განუსაზღვრელი	0-127	MSB
+00011101	1D	29	განუსაზღვრელი	0-127	MSB
+00011110	1E	30	განუსაზღვრელი	0-127	MSB
+00011111	1F	31	განუსაზღვრელი	0-127	MSB
+00100000	20	32	ბანკის შერჩევა	0-127	LSB
+00100001	21	33	მოდულაციის ბორბალი	0-127	LSB
+00100010	22	34	სუნთქვის კონტროლი	0-127	LSB
+00100011	23	35	განუსაზღვრელი	0-127	LSB
+00100100	24	36	ფეხის კონტროლერი	0-127	LSB
+00100101	25	37	პორტამენტოს დრო	0-127	LSB
+00100110	26	38	მონაცემთა შეყვანა	0-127	LSB
+00100111	27	39	არხის ხმა (ყოფილი მთავარი ხმა)	0-127	LSB
+00101000	28	40	ბალანსი	0-127	LSB
+00101001	29	41	განუსაზღვრელი	0-127	LSB
+00101010	2ა	42	პან	0-127	LSB
+00101011	2ბ	43	გამოხატვის კონტროლერი	0-127	LSB
+00101100	2C	44	ეფექტის კონტროლი 1	0-127	LSB
+00101101	2D	45	ეფექტის კონტროლი 2	0-127	LSB
+00101110	2E	46	განუსაზღვრელი	0-127	LSB
+00101111	2F	47	განუსაზღვრელი	0-127	LSB
+00110000	30	48	ზოგადი დანიშნულების კონტროლერი #1	0-127	LSB
+00110001	31	49	ზოგადი დანიშნულების კონტროლერი #2	0-127	LSB
+00110010	32	50	ზოგადი დანიშნულების კონტროლერი #3	0-127	LSB
+00110011	33	51	ზოგადი დანიშნულების კონტროლერი #4	0-127	LSB
+00110100	34	52	განუსაზღვრელი	0-127	LSB
+00110101	35	53	განუსაზღვრელი	0-127	LSB
+00110110	36	54	განუსაზღვრელი	0-127	LSB
+00110111	37	55	განუსაზღვრელი	0-127	LSB
+00111000	38	56	განუსაზღვრელი	0-127	LSB
+00111001	39	57	განუსაზღვრელი	0-127	LSB
+00111010	3ა	58	განუსაზღვრელი	0-127	LSB
+00111011	3ბ	59	განუსაზღვრელი	0-127	LSB
+00111100	3C	60	განუსაზღვრელი	0-127	LSB
+00111101	3D	61	განუსაზღვრელი	0-127	LSB
+00111110	3E	62	განუსაზღვრელი	0-127	LSB
+00111111	3F	63	განუსაზღვრელი	0-127	LSB
+01000000	40	64	* ამორტიზატორის პედლის ჩართვა/გამორთვა (Sustain)	<63=გამორთულია	>64=ჩართულია
+01000001	41	65	პორტამენტო ჩართულია/გამორთულია	<63=გამორთულია	>64=ჩართულია
+01000010	42	66	Sustenuto-ს ჩართვა/გამორთვა	<63=გამორთულია	>64=ჩართულია
+01000011	43	67	რბილი პედლის ჩართვა/გამორთვა	<63=გამორთულია	>64=ჩართულია
+01000100	44	68	ლეგატოს ფეხის გადამრთველი	<63=გამორთულია	>64=ჩართულია
+01000101	45	69	გააჩერეთ 2	<63=გამორთულია	>64=ჩართულია
+01000110	46	70	ხმის კონტროლერი 1 (ხმის ვარიაცია)	0-127	LSB
+01000111	47	71	ხმის კონტროლერი 2 (ტემბრი)	0-127	LSB
+01001000	48	72	ხმის კონტროლერი 3 (გამოშვების დრო)	0-127	LSB
+01001001	49	73	ხმის კონტროლერი 4 (შეტევის დრო)	0-127	LSB
+01001010	4ა	74	ხმის კონტროლერი 5 (სიკაშკაშე)	0-127	LSB
+01001011	4ბ	75	ხმის კონტროლერი 6	0-127	LSB
+01001100	4C	76	ხმის კონტროლერი 7	0-127	LSB
+01001101	4D	77	ხმის კონტროლერი 8	0-127	LSB
+01001110	4E	78	ხმის კონტროლერი 9	0-127	LSB
+01001111	4F	79	ხმის კონტროლერი 10	0-127	LSB
+01010000	50	80	ზოგადი დანიშნულების კონტროლერი #5	0-127	LSB
+01010001	51	81	ზოგადი დანიშნულების კონტროლერი #6	0-127	LSB
+01010010	52	82	ზოგადი დანიშნულების კონტროლერი #7	0-127	LSB
+01010011	53	83	ზოგადი დანიშნულების კონტროლერი #8	0-127	LSB
+01010100	54	84	პორტამენტოს კონტროლი	0-127	წყაროს შენიშვნა
+01010101	55	85	განუსაზღვრელი	0-127	LSB
+01010110	56	86	განუსაზღვრელი	0-127	LSB
+01010111	57	87	განუსაზღვრელი	0-127	LSB
+01011000	58	88	განუსაზღვრელი	0-127	LSB
+01011001	59	89	განუსაზღვრელი	0-127	LSB
+01011010	5ა	90	განუსაზღვრელი	0-127	LSB
+01011011	5ბ	91	ეფექტები 1 სიღრმე	0-127	LSB
+01011100	5C	92	ეფექტები 2 სიღრმე	0-127	LSB
+01011101	5D	93	ეფექტები 3 სიღრმე	0-127	LSB
+01011110	5E	94	ეფექტები 4 სიღრმე	0-127	LSB
+01011111	5F	95	ეფექტები 5 სიღრმე	0-127	LSB
  
-01100000	60	96	Data entry +1	N/A	 
-01100001	61	97	Data entry -1	N/A	 
-01100010	62	98	Non-Registered Parameter Number LSB	0-127	LSB
-01100011	63	99	Non-Registered Parameter Number MSB	0-127	MSB
-01100100	64	100	* Registered Parameter Number LSB	0-127	LSB
-01100101	65	101	* Registered Parameter Number MSB	0-127	MSB
-01100110	66	102	Undefined	?	 
-01100111	67	103	Undefined	?	 
-01101000	68	104	Undefined	?	 
-01101001	69	105	Undefined	?	 
-01101010	6A	106	Undefined	?	 
-01101011	6B	107	Undefined	?	 
-01101100	6C	108	Undefined	?	 
-01101101	6D	109	Undefined	?	 
-01101110	6E	110	Undefined	?	 
-01101111	6F	111	Undefined	?	 
-01110000	70	112	Undefined	?	 
-01110001	71	113	Undefined	?	 
-01110010	72	114	Undefined	?	 
-01110011	73	115	Undefined	?	 
-01110100	74	116	Undefined	?	 
-01110101	75	117	Undefined	?	 
-01110110	76	118	Undefined	?	 
-01110111	77	119	Undefined	?	 
+01100000	60	96	მონაცემთა შეყვანა +1	არ არის ხელმისაწვდომი	 
+01100001	61	97	მონაცემთა შეყვანა -1	არ არის ხელმისაწვდომი	 
+01100010	62	98	არარეგისტრირებული პარამეტრის ნომერი LSB	0-127	LSB
+01100011	63	99	არარეგისტრირებული პარამეტრის ნომერი MSB	0-127	MSB
+01100100	64	100	* რეგისტრირებული პარამეტრის ნომერი LSB	0-127	LSB
+01100101	65	101	* რეგისტრირებული პარამეტრის ნომერი MSB	0-127	MSB
+01100110	66	102	განუსაზღვრელი	?	 
+01100111	67	103	განუსაზღვრელი	?	 
+01101000	68	104	განუსაზღვრელი	?	 
+01101001	69	105	განუსაზღვრელი	?	 
+01101010	6ა	106	განუსაზღვრელი	?	 
+01101011	6ბ	107	განუსაზღვრელი	?	 
+01101100	6C	108	განუსაზღვრელი	?	 
+01101101	6D	109	განუსაზღვრელი	?	 
+01101110	6E	110	განუსაზღვრელი	?	 
+01101111	6F	111	განუსაზღვრელი	?	 
+01110000	70	112	განუსაზღვრელი	?	 
+01110001	71	113	განუსაზღვრელი	?	 
+01110010	72	114	განუსაზღვრელი	?	 
+01110011	73	115	განუსაზღვრელი	?	 
+01110100	74	116	განუსაზღვრელი	?	 
+01110101	75	117	განუსაზღვრელი	?	 
+01110110	76	118	განუსაზღვრელი	?	 
+01110111	77	119	განუსაზღვრელი	?	 
  
-01111000	78	120	All Sound Off	0	 
-01111001	79	121	* Reset All Controllers	0	 
-01111010	7A	122	Local control on/off	0=off	127=on
-01111011	7B	123	* All notes off	0	 
-01111100	7C	124	Omni mode off (+ all notes off)	0	 
-01111101	7D	125	Omni mode on (+ all notes off)	0	 
-01111110	7E	126	Poly mode on/off (+ all notes off)	**	 
-01111111	7F	127	Poly mode on (incl mono=off +all notes off)	0	 
-* Equipment must respond in order to comply with General MIDI level 1.
-** This equals the number of channels, or zero if the number of channels equals the number of voices in the receiver.
+01111000	78	120	ყველა ხმა გამორთულია	0	 
+01111001	79	121	* ყველა კონტროლერის გადატვირთვა	0	 
+01111010	7ა	122	ადგილობრივი კონტროლი ჩართვა/გამორთვა	0=გამორთულია	127=ჩართულია
+01111011	7ბ	123	* ყველა შენიშვნა გამორთულია	0	 
+01111100	7C	124	Omni რეჟიმი გამორთულია (+ ყველა ნოტი გამორთულია)	0	 
+01111101	7D	125	Omni რეჟიმი ჩართულია (+ ყველა ნოტი გამორთულია)	0	 
+01111110	7E	126	პოლი რეჟიმის ჩართვა/გამორთვა (+ ყველა ნოტი გამორთულია)	**	 
+011111111	7F	127	პოლი რეჟიმი ჩართულია (მონო რეჟიმის ჩათვლით = გამორთულია + ყველა ნოტი გამორთულია)	0	 
+* აღჭურვილობამ უნდა მოახდინოს რეაგირება ზოგადი MIDI დონის 1-ის შესაბამისად.
+** ეს უდრის არხების რაოდენობას ან ნულს, თუ არხების რაოდენობა უდრის მიმღებში არსებული ხმების რაოდენობას.
 
-Appendix 1.3 - Table of MIDI Note Numbers
-This table lists all MIDI Note Numbers by octave.
+დანართი 1.3 - MIDI ნოტების ნომრების ცხრილი
+ამ ცხრილში ჩამოთვლილია ყველა MIDI ნოტის ნომერი ოქტავის მიხედვით.
 
-The absolute octave number designations are based on Middle C = C4, which is an arbitrary but widely used assignment.
+აბსოლუტური ოქტავის რიცხვების აღნიშვნები ეფუძნება შუა C = C4-ს, რაც თვითნებური, მაგრამ ფართოდ გამოყენებული მინიჭებაა.
 
-Octave #	Note Numbers
- 	C	C#	D	D#	E	F	F#	G	G#	A	A#	B
+ოქტავა #	ნოტების ნომრები
+ 	C	C#	დ	D#	E	ფ	F#	გ	G#	ა	A#	ბ
 -1	0	1	2	3	4	5	6	7	8	9	10	11
 0	12	13	14	15	16	17	18	19	20	21	22	23
 1	24	25	26	27	28	29	30	31	32	33	34	35
@@ -1293,173 +1288,173 @@ Octave #	Note Numbers
 7	96	97	98	99	100	101	102	103	104	105	106	107
 8	108	109	110	111	112	113	114	115	116	117	118	119
 9	120	121	122	123	124	125	126	127	 	 	 	 
-Appendix 1.4 - General MIDI Instrument Patch Map
-The names of the instruments indicate what sort of sound will be heard when that instrument number (MIDI Program Change or "PC#") is selected on the GM synthesizer.
-These sounds are the same for all MIDI Channels except Channel 10, which has only percussion sounds and some sound "effects". (See [Appendix 1.5](https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_5) - General MIDI Percussion Key Map)
-GM Instrument Families
-The General MIDI instrument sounds are grouped by families. In each family are 8 specific instruments.
+დანართი 1.4 - MIDI ინსტრუმენტის ზოგადი პატჩ რუკა
+ინსტრუმენტების სახელები მიუთითებს, თუ როგორი ხმა გაისმის, როდესაც GM სინთეზატორზე აირჩევა ინსტრუმენტის ნომერი (MIDI პროგრამის შეცვლა ან "PC#".
+ეს ხმები ერთნაირია ყველა MIDI არხისთვის, გარდა მე-10 არხისა, რომელსაც მხოლოდ დასარტყამი ხმები და ზოგიერთი ხმოვანი „ეფექტი“ აქვს. (იხილეთ [დანართი 1.5](https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html#BMA1_5) - MIDI დასარტყამი კლავიშების ზოგადი რუკა)
+GM ინსტრუმენტების ოჯახები
+ზოგადი MIDI ინსტრუმენტის ხმები დაჯგუფებულია ოჯახების მიხედვით. თითოეულ ოჯახში 8 კონკრეტული ინსტრუმენტია.
 
-PC#	Family	PC#	Family
-1-8	Piano	65-72	Reed
-9-16	Chromatic Percussion	73-80	Pipe
-17-24	Organ	81-88	Synth Lead
-25-32	Guitar	89-96	Synth Pad
-33-40	Bass	97-104	Synth Effects
-41-48	Strings	105-112	Ethnic
-49-56	Ensemble	113-120	Percussive
-57-64	Brass	121-128	Sound Effects
-GM Instrument Patch Map
-Note: While GM does not define the actual characteristics of any sounds, the names in parentheses after each of the synth leads, pads, and sound effects are, in particular, intended only as guides.
+კომპიუტერის ნომერი	ოჯახი	კომპიუტერის ნომერი	ოჯახი
+1-8	ფორტეპიანო	65-72	ლერწამი
+9-16	ქრომატული პერკუსია	73-80	მილი
+17-24	ორღანი	81-88	სინთეზატორის წამყვანი
+25-32	გიტარა	89-96	სინთეზატორის პანელი
+33-40	ბასი	97-104	სინთეზატორის ეფექტები
+41-48	სიმებიანი ინსტრუმენტები	105-112	ეთნიკური
+49-56	ანსამბლი	113-120	დასარტყამი
+57-64	სპილენძი	121-128	ხმოვანი ეფექტები
+GM-ის ინსტრუმენტების პატჩ რუკა
+შენიშვნა: მიუხედავად იმისა, რომ GM არ განსაზღვრავს არცერთი ბგერის ფაქტობრივ მახასიათებლებს, სინთეზატორის თითოეული გამტარი ხაზის, ბალიშისა და ხმოვანი ეფექტის შემდეგ ფრჩხილებში მოცემული სახელწოდებები მხოლოდ სახელმძღვანელოდ არის განკუთვნილი.
 
-PC#	Instrument	PC#	Instrument
-1.	Acoustic Grand Piano	65.	Soprano Sax
-2.	Bright Acoustic Piano	66.	Alto Sax
-3.	Electric Grand Piano	67.	Tenor Sax
-4.	Honky-tonk Piano	68.	Baritone Sax
-5.	Electric Piano 1 (Rhodes Piano)	69.	Oboe
-6.	Electric Piano 2 (Chorused Piano)	70.	English Horn
-7.	Harpsichord	71.	Bassoon
-8.	Clavinet	72.	Clarinet
-9.	Celesta	73.	Piccolo
-10.	Glockenspiel	74.	Flute
-11.	Music Box	75.	Recorder
-12.	Vibraphone	76.	Pan Flute
-13.	Marimba	77.	Blown Bottle
-14.	Xylophone	78.	Shakuhachi
-15.	Tubular Bells	79.	Whistle
-16.	Dulcimer (Santur)	80.	Ocarina
-17.	Drawbar Organ (Hammond)	81.	Lead 1 (square wave)
-18.	Percussive Organ	82.	Lead 2 (sawtooth wave)
-19.	Rock Organ	83.	Lead 3 (calliope)
-20.	Church Organ	84.	Lead 4 (chiffer)
-21.	Reed Organ	85.	Lead 5 (charang)
-22.	Accordion (French)	86.	Lead 6 (voice solo)
-23.	Harmonica	87.	Lead 7 (fifths)
-24.	Tango Accordion (Band neon)	88.	Lead 8 (bass + lead)
-25.	Acoustic Guitar (nylon)	89.	Pad 1 (new age Fantasia)
-26.	Acoustic Guitar (steel)	90.	Pad 2 (warm)
-27.	Electric Guitar (jazz)	91.	Pad 3 (polysynth)
-28.	Electric Guitar (clean)	92.	Pad 4 (choir space voice)
-29.	Electric Guitar (muted)	93.	Pad 5 (bowed glass)
-30.	Overdriven Guitar	94.	Pad 6 (metallic pro)
-31.	Distortion Guitar	95.	Pad 7 (halo)
-32.	Guitar harmonics	96.	Pad 8 (sweep)
-33.	Acoustic Bass	97.	FX 1 (rain)
-34.	Electric Bass (fingered)	98.	FX 2 (soundtrack)
-35.	Electric Bass (picked)	99.	FX 3 (crystal)
-36.	Fretless Bass	100.	FX 4 (atmosphere)
-37.	Slap Bass 1	101.	FX 5 (brightness)
-38.	Slap Bass 2	102.	FX 6 (goblins)
-39.	Synth Bass 1	103.	FX 7 (echoes, drops)
-40.	Synth Bass 2	104.	FX 8 (sci-fi, star theme)
-41.	Violin	105.	Sitar
-42.	Viola	106.	Banjo
-43.	Cello	107.	Shamisen
-44.	Contrabass	108.	Koto
-45.	Tremolo Strings	109.	Kalimba
-46.	Pizzicato Strings	110.	Bag pipe
-47.	Orchestral Harp	111.	Fiddle
-48.	Timpani	112.	Shanai
-49.	String Ensemble 1 (strings)	113.	Tinkle Bell
-50.	String Ensemble 2 (slow strings)	114.	Agogo
-51.	SynthStrings 1	115.	Steel Drums
-52.	SynthStrings 2	116.	Woodblock
-53.	Choir Aahs	117.	Taiko Drum
-54.	Voice Oohs	118.	Melodic Tom
-55.	Synth Voice	119.	Synth Drum
-56.	Orchestra Hit	120.	Reverse Cymbal
-57.	Trumpet	121.	Guitar Fret Noise
-58.	Trombone	122.	Breath Noise
-59.	Tuba	123.	Seashore
-60.	Muted Trumpet	124.	Bird Tweet
-61.	French Horn	125.	Telephone Ring
-62.	Brass Section	126.	Helicopter
-63.	SynthBrass 1	127.	Applause
-64.	SynthBrass 2	128.	Gunshot
-Appendix 1.5 - General MIDI Percussion Key Map
-On MIDI Channel 10, each MIDI Note number ("Key#") corresponds to a different drum sound, as shown below. GM-compatible instruments must have the sounds on the keys shown here. While many current instruments also have additional sounds above or below the range show here, and may even have additional "kits" with variations of these sounds, only these sounds are supported by General MIDI.
+კომპიუტერის ნომერი	ინსტრუმენტი	კომპიუტერის ნომერი	ინსტრუმენტი
+1.	აკუსტიკური როიალი	65.	სოპრანო საქსოფონი
+2.	კაშკაშა აკუსტიკური ფორტეპიანო	66.	ალტო საქსოფონი
+3.	ელექტრო როიალი	67.	ტენორ საქსოფონი
+4.	ჰონკი-ტონკ ფორტეპიანო	68.	ბარიტონი საქსოფონი
+5.	ელექტრო ფორტეპიანო 1 (როდოსის ფორტეპიანო)	69.	ჰობოი
+6.	ელექტრო ფორტეპიანო 2 (ქორო-ფორტეპიანო)	70.	ინგლისური რქა
+7.	კლავესინი	71.	ფაგოტი
+8.	კლავინეტი	72.	კლარნეტი
+9.	სელესტა	73.	პიკოლო
+10.	გლოკენშპილი	74.	ფლეიტა
+11.	მუსიკალური ყუთი	75.	ჩამწერი
+12.	ვიბრაფონი	76.	პან ფლეიტა
+13.	მარიმბა	77.	გაბერილი ბოთლი
+14.	ქსილოფონი	78.	შაკუჰაჩი
+15.	მილისებრი ზარები	79.	სასტვენი
+16.	დულციმერი (სანტური)	80.	ოკარინა
+17.	ორღანი (ჰამონდი)	81.	ლიდერობა 1 (კვადრატული ტალღა)
+18.	დასარტყამი ორღანი	82.	ლიდერობა 2 (ხერხის კბილის ტალღა)
+19.	როკ ორღანი	83.	ლიდერი 3 (კალიოპე)
+20.	ეკლესიის ორღანი	84.	მე-4 წამყვანი (ჩიფერი)
+21.	რიდ ორღანი	85.	ლიდერობა 5 (ჩარანგი)
+22.	აკორდეონი (ფრანგული)	86.	წამყვანი 6 (ვოკალი სოლო)
+23.	ჰარმონიკა	87.	ლიდერობა 7 (მეხუთეები)
+24.	ტანგო აკორდეონი (ნეონის ზოლი)	88.	წამყვანი 8 (ბასი + წამყვანი)
+25.	აკუსტიკური გიტარა (ნეილონი)	89.	ბლოკი 1 (ახალი ეპოქის ფანტაზია)
+26.	აკუსტიკური გიტარა (ფოლადი)	90.	ბალიში 2 (თბილი)
+27.	ელექტრო გიტარა (ჯაზი)	91.	ბლოკი 3 (პოლისინთეზური)
+28.	ელექტრო გიტარა (სუფთა)	92.	პად 4 (გუნდის სივრცის ხმა)
+29.	ელექტრო გიტარა (მდუმარე)	93.	ბლოკი 5 (მოხრილი მინა)
+30.	ზედმეტად დატვირთული გიტარა	94.	პედი 6 (მეტალისფერი პრო)
+31.	დისტორშენ გიტარა	95.	ბლოკი 7 (ჰალო)
+32.	გიტარის ჰარმონიკები	96.	ბლოკი 8 (გადაფურცვლა)
+33.	აკუსტიკური ბასი	97.	FX 1 (წვიმა)
+34.	ელექტრო ბასი (თითებით)	98.	FX 2 (საუნდტრეკი)
+35.	ელექტრო ბასი (არჩეული)	99.	FX 3 (კრისტალი)
+36.	ულოკო ბასი	100.	FX 4 (ატმოსფერო)
+37.	სლეპ ბასი 1	101.	FX 5 (სიკაშკაშე)
+38.	სლეპ ბასი 2	102.	FX 6 (გობლინები)
+39.	სინთეზატორი ბასი 1	103.	FX 7 (ექოები, ვარდნები)
+40.	სინთეზატორი ბასი 2	104.	FX 8 (სამეცნიერო ფანტასტიკა, ვარსკვლავური თემა)
+41.	ვიოლინო	105.	სიტარი
+42.	ალტი	106.	ბანჯო
+43.	ჩელო	107.	შამიზენი
+44.	კონტრაბასი	108.	კოტო
+45.	ტრემოლოს სიმები	109.	კალიმბა
+46.	პიციკატოს სიმებიანი ინსტრუმენტები	110.	ტომრის მილი
+47.	ორკესტრული არფა	111.	ვიოლინო
+48.	ტიმპანი	112.	შანაი
+49.	სიმებიანი ანსამბლი 1 (სიმებიანი ინსტრუმენტები)	113.	ტინკლ ბელი
+50.	სიმებიანი ანსამბლი 2 (ნელი სიმები)	114.	აგოგო
+51.	სინთეზატორის სიმები 1	115.	ფოლადის დოლები
+52.	სინთეზატორის სიმები 2	116.	ხის ბლოკი
+53.	გუნდი აჰსი	117.	ტაიკო დრამი
+54.	ხმოვანი ოჰები	118.	მელოდიური ტომი
+55.	სინთეზატორის ხმა	119.	სინთეზატორის დრამი
+56.	ორკესტრის ჰიტი	120.	უკუ ციმბალი
+57.	საყვირი	121.	გიტარის ლადის ხმაური
+58.	ტრომბონი	122.	სუნთქვის ხმაური
+59.	ტუბა	123.	ზღვის სანაპირო
+60.	მდუმარე საყვირი	124.	ჩიტის ტვიტი
+61.	ფრანგული რქა	125.	ტელეფონის ზარი
+62.	სპილენძის სექცია	126.	ვერტმფრენი
+63.	სინთბრასი 1	127.	აპლოდისმენტები
+64.	სინთბრასი 2	128.	ცეცხლსასროლი იარაღი
+დანართი 1.5 - MIDI დასარტყამი კლავიშების ზოგადი რუკა
+MIDI არხ 10-ზე, თითოეული MIDI ნოტის ნომერი („Key#“) შეესაბამება სხვადასხვა დასარტყამ ინსტრუმენტზე დაწერილ ხმას, როგორც ეს ქვემოთ არის ნაჩვენები. GM-თავსებად ინსტრუმენტებს უნდა ჰქონდეთ აქ ნაჩვენებ კლავიშებზე არსებული ხმები. მიუხედავად იმისა, რომ ბევრ თანამედროვე ინსტრუმენტს ასევე აქვს დამატებითი ხმები აქ ნაჩვენებ დიაპაზონზე მაღლა ან ქვევით და შესაძლოა ჰქონდეს დამატებითი „კომპლექტები“ ამ ხმების ვარიაციებით, General MIDI მხოლოდ ამ ხმებს უჭერს მხარს.
 
-Key#	Note	Drum Sound	Key#	Note	Drum Sound
-35	B1	Acoustic Bass Drum	59	B3	Ride Cymbal 2
-36	C2	Bass Drum 1	60	C4	Hi Bongo
-37	C#2	Side Stick	61	C#4	Low Bongo
-38	D2	Acoustic Snare	62	D4	Mute Hi Conga
-39	D#2	Hand Clap	63	D#4	Open Hi Conga
-40	E2	Electric Snare	64	E4	Low Conga
-41	F2	Low Floor Tom	65	F4	High Timbale
-42	F#2	Closed Hi Hat	66	F#4	Low Timbale
-43	G2	High Floor Tom	67	G4	High Agogo
-44	G#2	Pedal Hi-Hat	68	G#4	Low Agogo
-45	A2	Low Tom	69	A4	Cabasa
-46	A#2	Open Hi-Hat	70	A#4	Maracas
-47	B2	Low-Mid Tom	71	B4	Short Whistle
-48	C3	Hi Mid Tom	72	C5	Long Whistle
-49	C#3	Crash Cymbal 1	73	C#5	Short Guiro
-50	D3	High Tom	74	D5	Long Guiro
-51	D#3	Ride Cymbal 1	75	D#5	Claves
-52	E3	Chinese Cymbal	76	E5	Hi Wood Block
-53	F3	Ride Bell	77	F5	Low Wood Block
-54	F#3	Tambourine	78	F#5	Mute Cuica
-55	G3	Splash Cymbal	79	G5	Open Cuica
-56	G#3	Cowbell	80	G#5	Mute Triangle
-57	A3	Crash Cymbal 2	81	A5	Open Triangle
-58	A#3	Vibraslap	 	 	 
-Appendix 2 - Program Fragments and Example MIDI Files
-Here are some of the routines to read and write variable-length numbers in MIDI Files. These routines are in C, and use getc and putc, which read and write single 8-bit characters from/to the files infile and outfile.
+გასაღები #	შენიშვნა	დასარტყამი დრამის ხმა	გასაღები #	შენიშვნა	დასარტყამი დრამის ხმა
+35	B1	აკუსტიკური ბას-დრამი	59	B3	ციმბალ 2-ზე გასეირნება
+36	C2	ბას-დრამი 1	60	C4	გამარჯობა, ბონგო
+37	C#2	გვერდითი ჯოხი	61	C#4	დაბალი ბონგო
+38	D2	აკუსტიკური ხაფანგი	62	D4	გაჩუმება Hi Conga-სთვის
+39	D#2	ხელის დაკვრა	63	D#4	ღია გამარჯობა კონგა
+40	E2	ელექტრო ხაფანგი	64	E4	დაბალი კონგა
+41	F2	დაბალი სართულის ტომი	65	F4	მაღალი ტიმბალი
+42	F#2	დახურული ჰაი-ჰეტი	66	F#4	დაბალი ტიმბალი
+43	G2	მაღალი სართულის ტომი	67	G4	მაღალი აგოგო
+44	G#2	პედლის ჰაი-ჰეტი	68	G#4	დაბალი აგოგო
+45	A2	დაბალი ტომი	69	A4	კაბასა
+46	A#2	ღია Hi-Hat	70	A#4	მარაკასები
+47	B2	დაბალი-საშუალო ტომი	71	B4	მოკლე სასტვენი
+48	C3	გამარჯობა მიდ ტომ	72	C5	გრძელი სასტვენი
+49	C#3	კრაშ ციმბალი 1	73	C#5	მოკლე გირო
+50	D3	მაღალი ტომი	74	D5	ლონგ გირო
+51	D#3	ციმბალზე 1 გასეირნება	75	D#5	კლავები
+52	E3	ჩინური ციმბალი	76	E5	გამარჯობა, ხის ბლოკი
+53	F3	ზარის ზარი	77	F5	დაბალი ხის ბლოკი
+54	F#3	დაირა	78	F#5	მუნჯი კუიკა
+55	G3	შხეფიანი ციმბალი	79	G5	ღია კუიკა
+56	G#3	ძროხის ზარი	80	G#5	მუნჯი სამკუთხედი
+57	A3	კრაშ ციმბალი 2	81	A5	ღია სამკუთხედი
+58	A#3	ვიბრასლაპი	 	 	 
+დანართი 2 - პროგრამის ფრაგმენტები და MIDI ფაილების მაგალითები
+აქ მოცემულია MIDI ფაილებში ცვლადი სიგრძის რიცხვების წაკითხვისა და ჩაწერის რამდენიმე რუტინა. ეს რუტინები C-შია და იყენებს getc-სა და putc-ს, რომლებიც კითხულობენ და წერენ ერთ 8-ბიტიან სიმბოლოებს infile და outfile ფაილებიდან/ფაილებში.
 
-WriteVarLen(value)
+WriteVarLen(მნიშვნელობა)
 register long value;
 {
 register long buffer;
-buffer = value & 0x7f;
-while((value >>= 7) > 0)
+ბუფერი = მნიშვნელობა & 0x7f;
+ხოლო((მნიშვნელობა >>= 7) > 0)
  {
- buffer <<= 8;
- buffer |= 0x80;
- buffer += (value &0x7f);
+ ბუფერი <<= 8;
+ ბუფერი |= 0x80;
+ ბუფერი += (მნიშვნელობა &0x7f);
  }
 
-while (TRUE)
+ხოლო (TRUE)
  {
- putc(buffer,outfile);
- if(buffer & 0x80) buffer >>= 8;
- else
- break;
+ putc(ბუფერული, outfile);
+ თუ(ბუფერული და 0x80) ბუფერული >>= 8;
+ სხვა შემთხვევაში
+ შესვენება;
  }
 }
 
 doubleword ReadVarLen()
 {
-register doubleword value;
-register byte c;
+doubleword-ის მნიშვნელობის რეგისტრაცია;
+ბაიტის c რეგისტრაცია;
 
-if((value = getc(infile)) & 0x80)
+თუ((მნიშვნელობა = getc(infile)) & 0x80)
  {
- value &= 0x7f;
- do
+ მნიშვნელობა &= 0x7f;
+ გააკეთე
   {
-  value = (value << 7) + ((c = getc(infile))) & 0x7f);
-  } while (c & 0x80);
+  მნიშვნელობა = (მნიშვნელობა << 7) + ((c = getc(infile))) & 0x7f);
+  } ხოლო (c & 0x80);
  }
-return(value);
+დაბრუნება(მნიშვნელობა);
 }
 
-As an example, MIDI Files for the following excerpt are shown below. First, a format 0 file is shown, with all information intermingled; then, a format 1 file is shown with all data separated into four tracks: one for tempo and time signature, and three for the notes. A resolution of 96 "ticks" per quarter note is used. A time signature of 4/4 and a tempo of 120, though implied, are explicitly stated.
+მაგალითად, ქვემოთ მოცემულია შემდეგი ამონარიდის MIDI ფაილები. პირველ რიგში, ნაჩვენებია 0 ფორმატის ფაილი, რომელშიც ყველა ინფორმაცია ერთმანეთშია გადახლართული; შემდეგ, ნაჩვენებია 1 ფორმატის ფაილი, სადაც ყველა მონაცემი დაყოფილია ოთხ ტრეკად: ერთი ტემპისა და ტაიმ-სიგნაციისთვის და სამი ნოტებისთვის. გამოყენებულია 96 „ტიკის“ გარჩევადობა თითო მეოთხედ ნოტზე. 4/4 ტაიმ-სიგნაცია და 120 ტემპი, თუმცა ნაგულისხმევია, აშკარად არის მითითებული.
 ტესტი.gif
-The contents of the MIDI stream represented by this example are broken down here:
-Delta-Time
-(decimal)	Event-Code
-(hex)	Other Bytes
-(decimal)	Comment
-0	FF 58	04 04 02 24 08	4 bytes; 4/4 time; 24 MIDI clocks/click, 8 32nd notes/ 24 MIDI clocks (24 MIDI clocks = 1 crotchet = 1 beat)
-0	FF 51	03 500000	3 bytes: 500,000 usec/ quarter note = 120 beats/minute
-0	C0	5	Ch.1 Program Change 5 = GM Patch 6 = Electric Piano 2
-0	C1	46	Ch.2 Program Change 46 = GM Patch 47 = Harp
-0	C2	70	Ch.3 Program Change 70 = GM Patch 71 = Bassoon
-0	92	48 96	Ch.3 Note On C3, forte
-0	92	60 96	Ch.3 Note On C4, forte
-96	91	67 64	Ch.2 Note On G4, mezzo-forte
-96	90	76 32	Ch.1 Note On E5, piano
+ამ მაგალითით წარმოდგენილი MIDI ნაკადის შინაარსი აქ არის დაყოფილი:
+დელტა-დრო
+(ათობითი)	მოვლენის კოდი
+(თექვსმეტობითი)	სხვა ბაიტები
+(ათობითი)	კომენტარი
+0	FF 58	04 04 02 24 08	4 ბაიტი; 4/4 ტაიმი; 24 MIDI ტაქტი/დაწკაპუნება, 8 32-ე ნოტი/24 MIDI ტაქტი (24 MIDI ტაქტი = 1 მეოთხედი = 1 დარტყმა)
+0	FF 51	03 500000	3 ბაიტი: 500,000 usec/ მეოთხედი ნოტი = 120 დარტყმა/წუთში
+0	C0	5	თავი 1 პროგრამის ცვლილება 5 = GM Patch 6 = ელექტრო ფორტეპიანო 2
+0	C1	46	თავი 2 პროგრამის ცვლილება 46 = GM Patch 47 = არფა
+0	C2	70	თავი 3 პროგრამის ცვლილება 70 = GM Patch 71 = ფაგოტი
+0	92	48 96	თავი 3 შენიშვნა C3-ზე, ფორტე
+0	92	60 96	თავი 3 შენიშვნა C4-ზე, ფორტე
+96	91	67 64	თავი 2 შენიშვნა G4-ზე, მეცო-ფორტე
+96	90	76 32	თავი 1 ნოტი E5-ზე, ფორტეპიანო
 192	82	48 64	თავი 3 შენიშვნა გამორთულია C3, სტანდარტული
 0	82	60 64	თავი 3 შენიშვნა გამორთულია C4, სტანდარტული
 0	81	67 64	თავი 2 შენიშვნა გამორთულია G4, სტანდარტული
