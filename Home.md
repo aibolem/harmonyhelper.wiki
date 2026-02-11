@@ -1,5 +1,9 @@
 [Welcome to the harmonyhelper wiki!](https://github.com/aibolem/harmonyhelper/wiki/Home)
 
+# Midi & harmonyhelper 
+
+Annotation by Harmoniclick (QuaNT) Pi (3.142857142815143) inviger i.b. 20260211 1302
+
 https://aibolem.github.io/harmonyhelper/doc/StandardMIDIfileformat.html
 
 
