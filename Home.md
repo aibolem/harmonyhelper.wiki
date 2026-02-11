@@ -1534,3 +1534,4 @@ doubleword-ის მნიშვნელობის რეგისტრა�
 
 https://tuneonmusic.com/music-tools/midi-to-audio/
 
+https://chromewebstore.google.com/detail/midi-to-mp3-converter/nedkchndenjhkoglaabmpmaobmcnfckl
