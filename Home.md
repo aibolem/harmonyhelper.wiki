@@ -16,6 +16,10 @@ I am very happy to explore my roots based on realiTY.
 
 i.b. (outer jargon & children hijackers) 
 
+it so great by one click of button change destination language! Next be: HögbÆRgs HAgels Binstitutet STOPP SETKVA BY SITKVA [Comet, Meteor, Satelit Artefactes & Space Garbidges Marking & Visualisation on Musicalisches & SpaceTelescoPing devices; simply ComPoSARC family ©1932 მÄPhysicosåååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååå Ångströmm & ÅнДстРёмм ___
+___ |||||||bARed]
+
+
 ___
 ___
 
