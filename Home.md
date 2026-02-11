@@ -8,9 +8,13 @@ All scientific enad or lonley languages wellcommed!
 We collect all our roots ownership, trofeed at different qaotic situations!
 
 
+ComPoSARC family ©1932 (sience 1932), more alter our genetic activity from 928 [BARDOS SCLJAR](https://ru.wikipedia.org/wiki/Варда_Склир) 
 
+I prefear Physic Chemie d'вÅРДгинаЛ (d'wÅRdginal) enad scientific dialects Pycckuü on Translit (Русский on my Nordic Grandma's mothers tong)
 
+I am very happy to explore my roots based on realiTY.
 
+i.b. (outer jargon & children hijackers) 
 
 ___
 ___
